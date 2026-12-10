@@ -45,7 +45,7 @@ If a photo can't load, the card shows the category icon instead, so nothing ever
 
 ## SEO & AI search (ChatGPT, Claude, Perplexity, Google AI)
 Built in:
-- **Structured data (JSON-LD) on every page:** `MedicalBusiness` (name, address, phone, fax, email, CHAP + Medicare credentials, service area), `WebSite`, `WebPage` with breadcrumbs. Plus `FAQPage` on the homepage, `OfferCatalog` of all 18 categories on Products, `BlogPosting` on articles, `ContactPage` on Contact.
+- **Structured data (JSON-LD) on every page:** `MedicalBusiness` (name, address, phone, fax, email), `WebSite`, `WebPage` with breadcrumbs. Plus `FAQPage` on the homepage, `OfferCatalog` of all 18 categories on Products, `BlogPosting` on articles, `ContactPage` on Contact.
 - **Unique titles and descriptions** with "durable medical equipment" and "North Barrington, IL" keywords; canonical URLs; `noindex` on the 404 page.
 - **Social sharing:** Open Graph + Twitter tags with a branded share image (`assets/share.jpg`), so links look good in texts, Facebook, LinkedIn, etc.
 - **`llms.txt`:** a plain-language summary of the business, pages, products and FAQ for AI assistants.
@@ -56,7 +56,7 @@ Built in:
 **After launch (off-site, these matter as much as the code):**
 1. **Google Search Console** and **Bing Webmaster Tools**: verify the domain and submit `https://www.nurayamedical.com/sitemap.xml`. (Bing also feeds ChatGPT search.)
 2. **Google Business Profile**: update the name to Nuraya Medical, the new North Barrington address, phone, website and category "Medical supply store". Add photos and ask happy customers for reviews.
-3. **Same name, address and phone everywhere** (Yelp, Apple Maps, Bing Places, Medicare supplier directory, Facebook). Old Jilani/Elk Grove listings confuse Google and AI tools.
+3. **Same name, address and phone everywhere** (Yelp, Apple Maps, Bing Places, Facebook). Old Jilani/Elk Grove listings confuse Google and AI tools.
 4. **Redirects:** point jilanimedical.com to nurayamedical.com so old links and rankings carry over.
 5. If the client publishes business hours, add them to the site and to `openingHours` in the structured data.
 6. Test at https://search.google.com/test/rich-results and https://validator.schema.org once live.
@@ -94,10 +94,10 @@ The site was built and checked against WCAG 2.1 Level AA, the standard courts an
 | File | Page |
 |---|---|
 | `index.html` | Home |
-| `about.html` | About Us, Mission/Vision, Core Values, CHAP |
+| `about.html` | About Us, Mission/Vision, Core Values, company facts |
 | `products.html` | All 18 product categories, with category filters |
 | `referral-forms.html` | DME Referral & CGM Libre order forms |
-| `blog.html` + `blog-*.html` | Blog and 3 articles |
+| `blog.html` + `blog-*.html` | Blog and 2 articles |
 | `contact.html` | Contact details and map |
 | `privacy.html` | Privacy Notice / Do Not Sell |
 | `accessibility.html` | Accessibility statement |
